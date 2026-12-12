@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Скачать — J.A.R.V.I.S.</title>
+<meta name="description" content="Как скачать и установить J.A.R.V.I.S. на Android: APK или магазин приложений, первый запуск и необязательный Termux.">
+<meta name="theme-color" content="#03141b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Скачать — J.A.R.V.I.S.">
+<meta property="og:description" content="Как скачать и установить J.A.R.V.I.S. на Android: APK или магазин приложений, первый запуск и необязательный Termux.">
+<meta property="og:image" content="https://edem123195-cmyk.github.io/Jarvis/assets/img/og.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="index.html" aria-label="J.A.R.V.I.S. — на главную"><svg viewBox="0 0 108 108" aria-hidden="true"><path d="M65,34.95 A22,22 0 1,1 43,34.95" fill="none" stroke="#2EE6E6" stroke-width="5" stroke-linecap="round"/><circle cx="54" cy="54" r="6.5" fill="#2EE6E6"/></svg><span>J.A.R.V.I.S.</span></a>
+    <nav class="nav" id="nav" aria-label="Разделы"><a href="features.html">Возможности</a><a href="download.html" aria-current="page">Скачать</a><a href="license.html">Лицензия</a><a href="faq.html">Вопросы</a><a class="btn btn-arc" href="download.html">Скачать</a></nav>
+    <a class="btn btn-arc" href="download.html">Скачать</a>
+    <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false" aria-label="Открыть меню">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<section class="section-tight">
+  <div class="wrap">
+    <div class="head">
+      <h1>Установка за пять минут</h1>
+      <p class="lead">Джарвис устанавливается как обычное приложение. Termux нужен только для офлайн-распознавания и моста Telegram — его можно поставить позже.</p>
+    </div>
+
+    <div class="two">
+      <ol class="steps" style="list-style:none;margin:0;padding:0">
+        <li class="step glass">
+          <div>
+            <h3>Скачайте приложение</h3>
+            <p>Файлом APK с этого сайта или из магазина приложений. Дальше Джарвис будет обновляться сам.</p>
+            <div class="actions">
+              <a class="btn btn-arc" data-link="apk" data-requires="apk" href="#" hidden>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19h14"/></svg>
+                Скачать APK
+              </a>
+              <a class="btn btn-glass" data-link="rustore" data-requires="rustore" href="#" rel="noopener" hidden>Открыть в RuStore</a>
+              <a class="btn btn-glass" data-link="channel" data-requires="channel" href="#" rel="noopener" hidden>APK в Telegram-канале</a>
+            </div>
+            <p data-missing="apk rustore channel" hidden style="margin-top:1rem;color:var(--foam)">Ссылка на скачивание появится здесь в день публикации.</p>
+          </div>
+        </li>
+        <li class="step glass">
+          <div>
+            <h3>Разрешите установку</h3>
+            <p>Если ставите APK: откройте файл, Android предложит разрешить установку из этого источника — разрешите для браузера или файлового менеджера. Из магазина приложений этот шаг не нужен.</p>
+          </div>
+        </li>
+        <li class="step glass">
+          <div>
+            <h3>Примите соглашение</h3>
+            <p>При первом запуске Джарвис покажет пользовательское соглашение, политику конфиденциальности и согласие на обработку данных. Без согласия приложение не запускается.</p>
+          </div>
+        </li>
+        <li class="step glass">
+          <div>
+            <h3>Пройдите мастер подготовки</h3>
+            <p>Он попросит нужные разрешения по одному и объяснит, зачем каждое. Затем предложит записать образец вашего голоса, чтобы команды выполнялись только для вас.</p>
+          </div>
+        </li>
+        <li class="step glass">
+          <div>
+            <h3>Подключите ИИ</h3>
+            <p>В <span class="code">Настройки → ИИ и общее</span> вставьте свой ключ сервиса ИИ. Ключ хранится только на телефоне.</p>
+          </div>
+        </li>
+        <li class="step glass">
+          <div>
+            <h3>Termux — по желанию</h3>
+            <p>Для распознавания речи без интернета и моста Telegram установите Termux из F-Droid. Мастер подготовки скопирует нужные команды — останется вставить их в Termux.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div style="display:grid;gap:var(--s3);position:sticky;top:92px">
+        <dl class="spec glass">
+          <dt>Android</dt><dd>8.0 и новее</dd>
+          <dt>Версия</dt><dd data-release="name">Mark-1</dd>
+          <dt data-release-row hidden>Выпущена</dt><dd data-release="date" data-release-row hidden></dd>
+          <dt data-release-row hidden>Размер</dt><dd data-release="size" data-release-row hidden></dd>
+          <dt>Офлайн-модели</dt><dd>скачиваются отдельно, по желанию</dd>
+          <dt>Интернет</dt><dd>для ИИ и озвучки; базовые команды работают без сети</dd>
+          <dt>Пробный период</dt><dd>3 дня, все функции</dd>
+          <dt>Возраст</dt><dd>18+</dd>
+        </dl>
+        <div class="glass release" data-release-notes hidden style="padding:var(--s3)"><h3>Что нового</h3><ul></ul></div>
+        <div class="phone sm" style="justify-self:center"><img src="assets/img/boot.webp" alt="Экран загрузки J.A.R.V.I.S. — «Сенсоры и связь»" loading="lazy" width="720" height="1493"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="wrap">
+    <div class="glass cta">
+      <div>
+        <h2>Пробный период закончился?</h2>
+        <p class="lead">Ключ лицензии активируется за минуту и привязывается к вашему телефону.</p>
+      </div>
+      <div class="actions"><a class="btn btn-arc" href="license.html">Как получить ключ</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="mark" href="index.html"><svg viewBox="0 0 108 108" aria-hidden="true"><path d="M65,34.95 A22,22 0 1,1 43,34.95" fill="none" stroke="#2EE6E6" stroke-width="5" stroke-linecap="round"/><circle cx="54" cy="54" r="6.5" fill="#2EE6E6"/></svg><span>J.A.R.V.I.S.</span></a>
+        <p style="margin-top:1rem;max-width:22rem">Голосовой ассистент для Android. Данные хранятся на вашем телефоне.</p>
+      </div>
+      <div>
+        <h3>Продукт</h3>
+        <ul><li><a href="features.html">Возможности</a></li><li><a href="download.html">Скачать и установить</a></li><li><a href="license.html">Лицензия и цена</a></li><li><a href="faq.html">Вопросы и ответы</a></li></ul>
+      </div>
+      <div>
+        <h3>Документы</h3>
+        <ul><li><a href="docs/privacy.html">Политика конфиденциальности</a></li><li><a href="docs/terms.html">Пользовательское соглашение</a></li><li><a href="docs/consent.html">Согласие на обработку данных</a></li></ul>
+      </div>
+      <div>
+        <h3>Связь</h3>
+        <ul>
+          <li data-requires="channel" hidden><a data-link="channel" href="#" rel="noopener">Telegram-канал</a></li>
+          <li data-requires="seller" hidden><a data-link="seller" href="#" rel="noopener">Купить ключ</a></li>
+          <li data-requires="email" hidden><a data-value="email" href="#"></a></li>
+          <li data-missing="channel seller email" hidden>Контакты появятся после запуска</li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-base">© <span data-year>2026</span> J.A.R.V.I.S. Mark-1</p>
+  </div>
+</footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/site.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!--
+title:
+description: Голосовой ассистент для Android: звонит, отвечает в Telegram в вашем стиле, ведёт расходы и запускает сценарии по одной фразе. Данные остаются в телефоне.
+scripts: sphere.js
+-->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Скажите. Джарвис сделает.</h1>
+      <p class="lead">Голосовой ассистент для Android, который не ограничивается ответами: звонит, пишет в Telegram вашим языком, считает расходы и запускает сценарии по одной фразе.</p>
+      <div class="actions">
+        <a class="btn btn-arc" href="download.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19h14"/></svg>
+          Скачать для Android
+        </a>
+        <a class="btn btn-glass" href="features.html">Все возможности</a>
+      </div>
+      <p class="hero-note">Android 8.0 и новее. 3 дня бесплатно со всеми функциями.</p>
+    </div>
+
+    <div class="core" data-core data-autowake data-dialog="#dialog">
+      <canvas tabindex="0" role="button" aria-pressed="false" aria-label="Сфера ядра: нажмите, чтобы запустить или остановить демонстрацию"></canvas>
+      <div class="core-status" aria-live="polite">
+        <div class="core-state">Отключено</div>
+        <div class="core-sub">Коснитесь сферы, чтобы запустить</div>
+      </div>
+      <div class="dialog" id="dialog" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="day-title">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="day-title">Один день с Джарвисом</h2>
+      <p class="lead">Рутина, которую он забирает себе, — от будильника до режима сна.</p>
+    </div>
+
+    <div class="day">
+      <article class="day-item">
+        <div class="day-time">07:00</div>
+        <div class="day-what">
+          <h3>Утро начинается со сводки</h3>
+          <p>Погода, планы на день и важные сообщения за ночь — голосом, пока вы собираетесь.</p>
+        </div>
+        <div class="say"><p class="q quote">Доброе утро, Джарвис</p><p class="a">Доброе утро, сэр. +3, без осадков. В 10:30 встреча, два важных сообщения в Telegram.</p></div>
+      </article>
+
+      <article class="day-item">
+        <div class="day-time">08:20</div>
+        <div class="day-what">
+          <h3>В дороге руки свободны</h3>
+          <p>Режим «Дорога» читает входящие вслух и принимает звонки на громкую. Позвонить или передать сообщение — одной фразой.</p>
+        </div>
+        <div class="say"><p class="q quote">Позвони маме и скажи, что я задержусь</p><p class="a">Звоню маме. Передам, что вы задерживаетесь.</p></div>
+      </article>
+
+      <article class="day-item">
+        <div class="day-time">10:30</div>
+        <div class="day-what">
+          <h3>Telegram отвечает за вас</h3>
+          <p>Пока вы на встрече, автоответ пишет друзьям вашим стилем: с вашими словечками, паузами и «печатает…». Важное — сразу вам.</p>
+        </div>
+        <div class="say"><p class="q quote">Отвечай в Telegram, пока я занят</p><p class="a">Включил автоответ. Срочное перешлю.</p></div>
+      </article>
+
+      <article class="day-item">
+        <div class="day-time">13:15</div>
+        <div class="day-what">
+          <h3>Расходы считаются сами</h3>
+          <p>Списания из уведомлений банка раскладываются по категориям. Чек из кафе — достаточно навести камеру на QR-код.</p>
+        </div>
+        <div class="say"><p class="q quote">Сколько я потратил на еду за неделю?</p><p class="a">4 870 ₽ — на 12% меньше, чем на прошлой неделе.</p></div>
+      </article>
+
+      <article class="day-item">
+        <div class="day-time">16:00</div>
+        <div class="day-what">
+          <h3>Звонок, который сделают за вас</h3>
+          <p>Голосовой агент позвонит по поручению, поговорит и пришлёт итог разговора текстом.</p>
+        </div>
+        <div class="say"><p class="q quote">Запиши меня в сервис на субботу</p><p class="a">Позвонил. Записал на субботу, 11:00. Итог разговора в журнале.</p></div>
+      </article>
+
+      <article class="day-item">
+        <div class="day-time">19:10</div>
+        <div class="day-what">
+          <h3>Дом встречает по сценарию</h3>
+          <p>Отключился Bluetooth машины — Джарвис запомнил, где вы припарковались. Подключились к домашнему Wi-Fi — сработал сценарий «Я дома».</p>
+        </div>
+        <div class="say"><p class="q quote">Где я оставил машину?</p><p class="a">На парковке у дома, 19:06. Показать на карте?</p></div>
+      </article>
+
+      <article class="day-item">
+        <div class="day-time">23:30</div>
+        <div class="day-what">
+          <h3>Ночью ничего не отвлекает</h3>
+          <p>Режим «Сон»: телефон затихает, будильник поставлен, а итоги дня ждут в журнале.</p>
+        </div>
+        <div class="say"><p class="q quote">Спокойной ночи</p><p class="a">Режим «Сон» включён. Будильник на 07:00.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="real-title">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="real-title">Так он выглядит на самом деле</h2>
+      <p class="lead">Запись экрана телефона без монтажа: сфера — это рубильник ядра.</p>
+    </div>
+    <div class="real">
+      <div class="callouts">
+        <div class="callout"><h3>Касание запускает ядро</h3><p>Сфера разлетается и собирается заново — микрофон, зрение и автоответ включаются за секунду.</p></div>
+        <div class="callout"><h3>Статусы на виду</h3><p>Какой ИИ работает, слушает ли микрофон, включён ли автоответ — четыре индикатора под сферой.</p></div>
+      </div>
+      <div class="phone">
+        <video src="assets/video/sphere.mp4" poster="assets/video/sphere-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Запись экрана: запуск ядра Джарвиса"></video>
+      </div>
+      <div class="callouts right">
+        <div class="callout"><h3>Журнал дня</h3><p>Режимы, напоминания и планы — лента событий прямо на главном экране.</p></div>
+        <div class="callout"><h3>Восемь тем оформления</h3><p>Лазурь, Рубин, Золото, Аметист, Изумруд и другие — сфера и интерфейс меняют цвет вместе.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="vault-title">
+  <div class="wrap vault">
+    <div>
+      <h2 id="vault-title">Ваши данные живут в вашем телефоне</h2>
+      <p class="lead" style="margin-top:1.2rem">У Джарвиса нет облака разработчика, аналитики и рекламы. Переписка, голос, контакты и расходы хранятся на устройстве и не попадают даже в резервные копии.</p>
+      <p style="margin-top:1.5rem"><a href="docs/privacy.html">Политика конфиденциальности</a></p>
+    </div>
+    <div class="facts">
+      <div class="fact"><h3>Внешние сервисы — только ваши</h3><p>Запрос уходит в сервис ИИ или озвучки, только если вы сами подключили его своим ключом.</p></div>
+      <div class="fact"><h3>Слушает только вас</h3><p>Голосовая биометрия: команды чужим голосом не выполняются.</p></div>
+      <div class="fact"><h3>Необратимое — после «да»</h3><p>Удалить данные, отправить SMS, позвонить на незнакомый номер — Джарвис сначала переспросит.</p></div>
+      <div class="fact"><h3>Работает без интернета</h3><p>Распознавание речи и базовые команды работают офлайн, если установлен Termux.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="wrap">
+    <div class="glass cta">
+      <div>
+        <h2>Попробуйте три дня бесплатно</h2>
+        <p class="lead">Все функции открыты с первой минуты. Понравится — лицензия от 299 ₽ в месяц или 1 490 ₽ навсегда.</p>
+      </div>
+      <div class="actions">
+        <a class="btn btn-arc" href="download.html">Скачать</a>
+        <a class="btn btn-glass" href="license.html">Цена и лицензия</a>
+      </div>
+    </div>
+  </div>
+</section>

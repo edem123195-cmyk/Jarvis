@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Вопросы — J.A.R.V.I.S.</title>
+<meta name="description" content="Ответы на частые вопросы о J.A.R.V.I.S.: установка, ключи ИИ, приватность, лицензия, Termux и Telegram.">
+<meta name="theme-color" content="#03141b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Вопросы — J.A.R.V.I.S.">
+<meta property="og:description" content="Ответы на частые вопросы о J.A.R.V.I.S.: установка, ключи ИИ, приватность, лицензия, Termux и Telegram.">
+<meta property="og:image" content="https://edem123195-cmyk.github.io/Jarvis/assets/img/og.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="index.html" aria-label="J.A.R.V.I.S. — на главную"><svg viewBox="0 0 108 108" aria-hidden="true"><path d="M65,34.95 A22,22 0 1,1 43,34.95" fill="none" stroke="#2EE6E6" stroke-width="5" stroke-linecap="round"/><circle cx="54" cy="54" r="6.5" fill="#2EE6E6"/></svg><span>J.A.R.V.I.S.</span></a>
+    <nav class="nav" id="nav" aria-label="Разделы"><a href="features.html">Возможности</a><a href="download.html">Скачать</a><a href="license.html">Лицензия</a><a href="faq.html" aria-current="page">Вопросы</a><a class="btn btn-arc" href="download.html">Скачать</a></nav>
+    <a class="btn btn-arc" href="download.html">Скачать</a>
+    <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false" aria-label="Открыть меню">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<section class="section-tight">
+  <div class="wrap">
+    <div class="head">
+      <h1>Вопросы и ответы</h1>
+      <p class="lead">Не нашли ответ? Напишите в <a data-link="seller" href="license.html" rel="noopener">Telegram</a> — ответим лично.</p>
+    </div>
+
+    <div class="faq-group">
+      <h2>Начало работы</h2>
+      <div class="faq">
+        <details><summary>Почему приложения нет в Google Play?</summary><div class="ans"><p>Джарвис использует возможности, которые Google Play ограничивает: автоответ в мессенджерах, управление звонками, службу специальных возможностей для агента. Поэтому приложение распространяется файлом APK и через альтернативные магазины.</p></div></details>
+        <details><summary>Безопасно ли ставить APK не из Google Play?</summary><div class="ans"><p>Скачивайте APK только по ссылкам с этого сайта или из официального канала. Каждая версия подписана одним ключом разработчика: если файл подменить, Android не установит его поверх настоящего.</p></div></details>
+        <details><summary>Нужен ли root?</summary><div class="ans"><p>Нет. Все функции работают на обычном телефоне. Нужные разрешения мастер подготовки попросит сам и объяснит, зачем каждое.</p></div></details>
+        <details><summary>На каких телефонах работает?</summary><div class="ans"><p>На Android 8.0 и новее. Лучше всего — на телефонах последних лет: распознавание речи на устройстве и сфера используют процессор и графику.</p></div></details>
+      </div>
+    </div>
+
+    <div class="faq-group">
+      <h2>ИИ и голос</h2>
+      <div class="faq">
+        <details><summary>Зачем нужен свой ключ ИИ?</summary><div class="ans"><p>Сложные просьбы Джарвис отправляет в языковую модель. Вы подключаете сервис ИИ своим ключом и платите ему напрямую — без наценки и посредников. Ключ хранится только на вашем телефоне.</p><p>Простые команды — фонарик, таймер, звонок, будильник — выполняются без ИИ и без интернета.</p></div></details>
+        <details><summary>Можно ли сменить голос Джарвиса?</summary><div class="ans"><p>Да. Есть системная озвучка Android и подключаемые голоса ElevenLabs, Fish Audio и OpenAI — по вашему ключу.</p></div></details>
+        <details><summary>Работает ли без интернета?</summary><div class="ans"><p>Базовые команды — да. Для полноценного распознавания речи без сети установите Termux и офлайн-модель через мастер подготовки. Ответы ИИ и облачные голоса требуют интернета.</p></div></details>
+        <details><summary>Будет ли Джарвис слушать посторонних?</summary><div class="ans"><p>Если записать образец голоса, включится биометрия: команды чужим голосом выполняться не будут.</p></div></details>
+      </div>
+    </div>
+
+    <div class="faq-group">
+      <h2>Данные и приватность</h2>
+      <div class="faq">
+        <details><summary>Какие данные получает разработчик?</summary><div class="ans"><p>Никаких личных. Переписка, контакты, голос и расходы остаются на телефоне. Разработчику уходят только технические отчёты о целостности приложения: код события, версия и время — без содержимого ваших данных.</p><p>Подробно — в <a href="docs/privacy.html">политике конфиденциальности</a>.</p></div></details>
+        <details><summary>Как удалить свои данные?</summary><div class="ans"><p>В <span class="code">Настройки → Безопасность и права → Соглашение и конфиденциальность</span> нажмите «Отозвать согласие». Приложение остановится; данные можно стереть в настройках Android или удалив приложение.</p></div></details>
+        <details><summary>Зачем столько разрешений?</summary><div class="ans"><p>Каждое разрешение открывает конкретную функцию: микрофон — голос, контакты — звонки по имени, уведомления — автоответ и учёт расходов. Отказаться можно от любого — отключится только связанная функция.</p></div></details>
+      </div>
+    </div>
+
+    <div class="faq-group">
+      <h2>Лицензия</h2>
+      <div class="faq">
+        <details><summary>Что будет после пробного периода или окончания срока?</summary><div class="ans"><p>Появится экран активации с кодом устройства. Отправьте код продавцу, получите ключ и вставьте его — Джарвис продолжит работу с теми же настройками и данными.</p></div></details>
+        <details><summary>Как обновлять Джарвис?</summary><div class="ans"><p>Никак — он обновляется сам. Раз в сутки Джарвис проверяет, есть ли новая версия, показывает, что изменилось, и после вашего «Обновить» ставит её поверх старой. Лицензия, настройки и память сохраняются. Проверить вручную: <span class="code">Настройки → Безопасность и права → Лицензия → Обновления</span>.</p></div></details>
+        <details><summary>Можно ли перенести ключ на другой телефон?</summary><div class="ans"><p>Ключ привязан к устройству. При смене телефона напишите продавцу новый код устройства.</p></div></details>
+        <details><summary>Сколько стоит?</summary><div class="ans"><p>Первые 3 дня бесплатно. Дальше: месяц — 299 ₽, 3 месяца — 590 ₽, навсегда — 1 490 ₽ (все обновления Mark-1 включены). Подробнее — на странице <a href="license.html">«Лицензия»</a>.</p></div></details>
+        <details><summary>Как оплатить?</summary><div class="ans"><p>Переводом по номеру карты или через СБП. Напишите продавцу<span data-requires="sellerName" hidden> — <a data-link="seller" href="#" rel="noopener"><span data-value="sellerName"></span></a></span> тариф и код устройства — он пришлёт реквизиты, а после оплаты ключ.</p></div></details>
+      </div>
+    </div>
+
+    <div class="faq-group">
+      <h2>Termux и Telegram</h2>
+      <div class="faq">
+        <details><summary>Что такое Termux и обязателен ли он?</summary><div class="ans"><p>Termux — бесплатное приложение-терминал для Android. Он не обязателен. Джарвису он нужен для офлайн-распознавания речи и моста Telegram. Устанавливайте его из F-Droid: версия в Google Play устарела.</p></div></details>
+        <details><summary>Как работает автоответ в Telegram?</summary><div class="ans"><p>Мост запускается в Termux на вашем телефоне и подключается к вашему аккаунту Telegram. Сообщения не проходят через серверы разработчика. Вы решаете, кому отвечать автоматически, а кого только показывать.</p></div></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="mark" href="index.html"><svg viewBox="0 0 108 108" aria-hidden="true"><path d="M65,34.95 A22,22 0 1,1 43,34.95" fill="none" stroke="#2EE6E6" stroke-width="5" stroke-linecap="round"/><circle cx="54" cy="54" r="6.5" fill="#2EE6E6"/></svg><span>J.A.R.V.I.S.</span></a>
+        <p style="margin-top:1rem;max-width:22rem">Голосовой ассистент для Android. Данные хранятся на вашем телефоне.</p>
+      </div>
+      <div>
+        <h3>Продукт</h3>
+        <ul><li><a href="features.html">Возможности</a></li><li><a href="download.html">Скачать и установить</a></li><li><a href="license.html">Лицензия и цена</a></li><li><a href="faq.html">Вопросы и ответы</a></li></ul>
+      </div>
+      <div>
+        <h3>Документы</h3>
+        <ul><li><a href="docs/privacy.html">Политика конфиденциальности</a></li><li><a href="docs/terms.html">Пользовательское соглашение</a></li><li><a href="docs/consent.html">Согласие на обработку данных</a></li></ul>
+      </div>
+      <div>
+        <h3>Связь</h3>
+        <ul>
+          <li data-requires="channel" hidden><a data-link="channel" href="#" rel="noopener">Telegram-канал</a></li>
+          <li data-requires="seller" hidden><a data-link="seller" href="#" rel="noopener">Купить ключ</a></li>
+          <li data-requires="email" hidden><a data-value="email" href="#"></a></li>
+          <li data-missing="channel seller email" hidden>Контакты появятся после запуска</li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-base">© <span data-year>2026</span> J.A.R.V.I.S. Mark-1</p>
+  </div>
+</footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/site.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>J.A.R.V.I.S.</title>
+<meta name="description" content="Голосовой ассистент для Android: звонит, отвечает в Telegram в вашем стиле, ведёт расходы и запускает сценарии по одной фразе. Данные остаются в телефоне.">
+<meta name="theme-color" content="#03141b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="J.A.R.V.I.S.">
+<meta property="og:description" content="Голосовой ассистент для Android: звонит, отвечает в Telegram в вашем стиле, ведёт расходы и запускает сценарии по одной фразе. Данные остаются в телефоне.">
+<meta property="og:image" content="https://edem123195-cmyk.github.io/Jarvis/assets/img/og.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="index.html" aria-label="J.A.R.V.I.S. — на главную"><svg viewBox="0 0 108 108" aria-hidden="true"><path d="M65,34.95 A22,22 0 1,1 43,34.95" fill="none" stroke="#2EE6E6" stroke-width="5" stroke-linecap="round"/><circle cx="54" cy="54" r="6.5" fill="#2EE6E6"/></svg><span>J.A.R.V.I.S.</span></a>
+    <nav class="nav" id="nav" aria-label="Разделы"><a href="features.html">Возможности</a><a href="download.html">Скачать</a><a href="license.html">Лицензия</a><a href="faq.html">Вопросы</a><a class="btn btn-arc" href="download.html">Скачать</a></nav>
+    <a class="btn btn-arc" href="download.html">Скачать</a>
+    <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false" aria-label="Открыть меню">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Скажите. Джарвис сделает.</h1>
+      <p class="lead">Голосовой ассистент для Android, который не ограничивается ответами: звонит, пишет в Telegram вашим языком, считает расходы и запускает сценарии по одной фразе.</p>
+      <div class="actions">
+        <a class="btn btn-arc" href="download.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19h14"/></svg>
+          Скачать для Android
+        </a>
+        <a class="btn btn-glass" href="features.html">Все возможности</a>
+      </div>
+      <p class="hero-note">Android 8.0 и новее. 3 дня бесплатно со всеми функциями.</p>
+    </div>
+
+    <div class="core" data-core data-autowake data-dialog="#dialog">
+      <canvas tabindex="0" role="button" aria-pressed="false" aria-label="Сфера ядра: нажмите, чтобы запустить или остановить демонстрацию"></canvas>
+      <div class="core-status" aria-live="polite">
+        <div class="core-state">Отключено</div>
+        <div class="core-sub">Коснитесь сферы, чтобы запустить</div>
+      </div>
+      <div class="dialog" id="dialog" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="day-title">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="day-title">Один день с Джарвисом</h2>
+      <p class="lead">Рутина, которую он забирает себе, — от будильника до режима сна.</p>
+    </div>
+
+    <div class="day">
+      <article class="day-item">
+        <div class="day-time">07:00</div>
+        <div class="day-what">
+          <h3>Утро начинается со сводки</h3>
+          <p>Погода, планы на день и важные сообщения за ночь — голосом, пока вы собираетесь.</p>
+        </div>
+        <div class="say"><p class="q quote">Доброе утро, Джарвис</p><p class="a">Доброе утро, сэр. +3, без осадков. В 10:30 встреча, два важных сообщения в Telegram.</p></div>
+      </article>
+
+      <article class="day-item">
+        <div class="day-time">08:20</div>
+        <div class="day-what">
+          <h3>В дороге руки свободны</h3>
+          <p>Режим «Дорога» читает входящие вслух и принимает звонки на громкую. Позвонить или передать сообщение — одной фразой.</p>
+        </div>
+        <div class="say"><p class="q quote">Позвони маме и скажи, что я задержусь</p><p class="a">Звоню маме. Передам, что вы задерживаетесь.</p></div>
+      </article>
+
+      <article class="day-item">
+        <div class="day-time">10:30</div>
+        <div class="day-what">
+          <h3>Telegram отвечает за вас</h3>
+          <p>Пока вы на встрече, автоответ пишет друзьям вашим стилем: с вашими словечками, паузами и «печатает…». Важное — сразу вам.</p>
+        </div>
+        <div class="say"><p class="q quote">Отвечай в Telegram, пока я занят</p><p class="a">Включил автоответ. Срочное перешлю.</p></div>
+      </article>
+
+      <article class="day-item">
+        <div class="day-time">13:15</div>
+        <div class="day-what">
+          <h3>Расходы считаются сами</h3>
+          <p>Списания из уведомлений банка раскладываются по категориям. Чек из кафе — достаточно навести камеру на QR-код.</p>
+        </div>
+        <div class="say"><p class="q quote">Сколько я потратил на еду за неделю?</p><p class="a">4 870 ₽ — на 12% меньше, чем на прошлой неделе.</p></div>
+      </article>
+
+      <article class="day-item">
+        <div class="day-time">16:00</div>
+        <div class="day-what">
+          <h3>Звонок, который сделают за вас</h3>
+          <p>Голосовой агент позвонит по поручению, поговорит и пришлёт итог разговора текстом.</p>
+        </div>
+        <div class="say"><p class="q quote">Запиши меня в сервис на субботу</p><p class="a">Позвонил. Записал на субботу, 11:00. Итог разговора в журнале.</p></div>
+      </article>
+
+      <article class="day-item">
+        <div class="day-time">19:10</div>
+        <div class="day-what">
+          <h3>Дом встречает по сценарию</h3>
+          <p>Отключился Bluetooth машины — Джарвис запомнил, где вы припарковались. Подключились к домашнему Wi-Fi — сработал сценарий «Я дома».</p>
+        </div>
+        <div class="say"><p class="q quote">Где я оставил машину?</p><p class="a">На парковке у дома, 19:06. Показать на карте?</p></div>
+      </article>
+
+      <article class="day-item">
+        <div class="day-time">23:30</div>
+        <div class="day-what">
+          <h3>Ночью ничего не отвлекает</h3>
+          <p>Режим «Сон»: телефон затихает, будильник поставлен, а итоги дня ждут в журнале.</p>
+        </div>
+        <div class="say"><p class="q quote">Спокойной ночи</p><p class="a">Режим «Сон» включён. Будильник на 07:00.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="real-title">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="real-title">Так он выглядит на самом деле</h2>
+      <p class="lead">Запись экрана телефона без монтажа: сфера — это рубильник ядра.</p>
+    </div>
+    <div class="real">
+      <div class="callouts">
+        <div class="callout"><h3>Касание запускает ядро</h3><p>Сфера разлетается и собирается заново — микрофон, зрение и автоответ включаются за секунду.</p></div>
+        <div class="callout"><h3>Статусы на виду</h3><p>Какой ИИ работает, слушает ли микрофон, включён ли автоответ — четыре индикатора под сферой.</p></div>
+      </div>
+      <div class="phone">
+        <video src="assets/video/sphere.mp4" poster="assets/video/sphere-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Запись экрана: запуск ядра Джарвиса"></video>
+      </div>
+      <div class="callouts right">
+        <div class="callout"><h3>Журнал дня</h3><p>Режимы, напоминания и планы — лента событий прямо на главном экране.</p></div>
+        <div class="callout"><h3>Восемь тем оформления</h3><p>Лазурь, Рубин, Золото, Аметист, Изумруд и другие — сфера и интерфейс меняют цвет вместе.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="vault-title">
+  <div class="wrap vault">
+    <div>
+      <h2 id="vault-title">Ваши данные живут в вашем телефоне</h2>
+      <p class="lead" style="margin-top:1.2rem">У Джарвиса нет облака разработчика, аналитики и рекламы. Переписка, голос, контакты и расходы хранятся на устройстве и не попадают даже в резервные копии.</p>
+      <p style="margin-top:1.5rem"><a href="docs/privacy.html">Политика конфиденциальности</a></p>
+    </div>
+    <div class="facts">
+      <div class="fact"><h3>Внешние сервисы — только ваши</h3><p>Запрос уходит в сервис ИИ или озвучки, только если вы сами подключили его своим ключом.</p></div>
+      <div class="fact"><h3>Слушает только вас</h3><p>Голосовая биометрия: команды чужим голосом не выполняются.</p></div>
+      <div class="fact"><h3>Необратимое — после «да»</h3><p>Удалить данные, отправить SMS, позвонить на незнакомый номер — Джарвис сначала переспросит.</p></div>
+      <div class="fact"><h3>Работает без интернета</h3><p>Распознавание речи и базовые команды работают офлайн, если установлен Termux.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="wrap">
+    <div class="glass cta">
+      <div>
+        <h2>Попробуйте три дня бесплатно</h2>
+        <p class="lead">Все функции открыты с первой минуты. Понравится — лицензия от 299 ₽ в месяц или 1 490 ₽ навсегда.</p>
+      </div>
+      <div class="actions">
+        <a class="btn btn-arc" href="download.html">Скачать</a>
+        <a class="btn btn-glass" href="license.html">Цена и лицензия</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="mark" href="index.html"><svg viewBox="0 0 108 108" aria-hidden="true"><path d="M65,34.95 A22,22 0 1,1 43,34.95" fill="none" stroke="#2EE6E6" stroke-width="5" stroke-linecap="round"/><circle cx="54" cy="54" r="6.5" fill="#2EE6E6"/></svg><span>J.A.R.V.I.S.</span></a>
+        <p style="margin-top:1rem;max-width:22rem">Голосовой ассистент для Android. Данные хранятся на вашем телефоне.</p>
+      </div>
+      <div>
+        <h3>Продукт</h3>
+        <ul><li><a href="features.html">Возможности</a></li><li><a href="download.html">Скачать и установить</a></li><li><a href="license.html">Лицензия и цена</a></li><li><a href="faq.html">Вопросы и ответы</a></li></ul>
+      </div>
+      <div>
+        <h3>Документы</h3>
+        <ul><li><a href="docs/privacy.html">Политика конфиденциальности</a></li><li><a href="docs/terms.html">Пользовательское соглашение</a></li><li><a href="docs/consent.html">Согласие на обработку данных</a></li></ul>
+      </div>
+      <div>
+        <h3>Связь</h3>
+        <ul>
+          <li data-requires="channel" hidden><a data-link="channel" href="#" rel="noopener">Telegram-канал</a></li>
+          <li data-requires="seller" hidden><a data-link="seller" href="#" rel="noopener">Купить ключ</a></li>
+          <li data-requires="email" hidden><a data-value="email" href="#"></a></li>
+          <li data-missing="channel seller email" hidden>Контакты появятся после запуска</li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-base">© <span data-year>2026</span> J.A.R.V.I.S. Mark-1</p>
+  </div>
+</footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/sphere.js"></script>
+</body>
+</html>
