@@ -1,12 +1,12 @@
 {
-  "versionCode": 301,
-  "versionName": "Mark-1.0",
-  "date": "12.12.2026",
+  "versionCode": 302,
+  "versionName": "Mark-1.1",
+  "date": "13.12.2026",
   "notes": [
-    "Первый публичный выпуск"
+    "Улучшен автоответ, добавлены профили учеба/работа, улучшена персонализация"
   ],
-  "apk": "https://github.com/edem123195-cmyk/Jarvis/releases/download/v301/Jarvis.apk",
-  "sha256": "d765a31e4e0c6737be71193da62a5d3166f5c1bdde3da97c2d27d00e7ea6beab",
-  "size": 88775913,
+  "apk": "https://github.com/edem123195-cmyk/Jarvis/releases/download/v302/Jarvis.apk",
+  "sha256": "ad912b2aa6fa7ae37ffc14d44f15c67ea5d996ea2b31898eed6fad283d3a7839",
+  "size": 89051269,
   "minSdk": 26
 }
